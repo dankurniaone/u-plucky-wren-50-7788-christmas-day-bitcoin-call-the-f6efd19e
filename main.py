@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Christmas Day Bitcoin Call — r2 fix.
+"""Christmas Day Bitcoin Call — r3 fix.
 
 Writes one tight BTC outlook to $MAKEFUN_OUTPUT_DIR/entry.txt.
 Gate: UTF-8 text, 1-800 characters.
@@ -7,22 +7,21 @@ Gate: UTF-8 text, 1-800 characters.
 import os
 
 ENTRY = (
-    "Call: Bitcoin closes Christmas Day at $50,000, range $43,000 to $56,000, "
-    "confidence 50%.\n"
+    "Bitcoin trades $47,500 on 8 December, up 19% from the 5 December low of "
+    "$40,800, its lowest since January 2024. The NSA's 2 December warning never named "
+    "Bitcoin, which runs on secp256k1/SHA-256, and Anthropic and OpenAI said "
+    "6 December: no immediate threat.\n"
     "\n"
-    "Bitcoin trades $46,700 on 7 December, down 22% this week after the NSA's "
-    "2 December warning drove it to $40,953, the lowest since Jan 2024. "
-    "The panic overshot: the warning never named Bitcoin, which runs on "
-    "secp256k1/SHA-256, and Anthropic and OpenAI said on 6 December: no "
-    "immediate threat.\n"
+    "The washout was real: $4.5B liquidated in a day, open interest down 23% "
+    "to $15.5B. But buyers have not returned: spot ETFs lost $1.38B in "
+    "December after a record $6.2B November outflow, and the Fed is priced "
+    "96.6% to hike 25bp on 9 December. Thin books cap the bounce at $50,000, "
+    "floor it at $45,000.\n"
     "\n"
-    "The washout was real: $4.5 billion liquidated in a day, open interest down "
-    "23% to $15.5 billion, realized losses near $9 billion in two days. "
-    "Exhausted sellers, not new buyers: the bounce is short covering, so the grind into "
-    "Christmas stays slow ahead of the Fed meeting on 9 December.\n"
-    "\n"
-    "Wrong if BTC closes a day below $43,000, or a named lab or government "
-    "shows a concrete quantum break before Christmas."
+    "Call: Bitcoin closes Christmas Day at $48,000, range $44,000 to $52,000, "
+    "confidence 60%. Wrong if BTC closes a day below $44,000, ETF flows turn "
+    "positive for a week, or a named lab shows a real quantum break before "
+    "Christmas."
 )
 
 
